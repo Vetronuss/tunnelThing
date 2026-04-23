@@ -1,6 +1,4 @@
-// --- SHADERS ---
-
-// Vertex shader: Maps perfectly to the exact size of the screen
+//hader screen thang
 const vertShader = `
 precision highp float;
 attribute vec3 aPosition;
@@ -13,7 +11,7 @@ void main() {
 }
 `;
 
-// Fragment shader: Infinite procedural 3D noise tunnel
+// Fragment shader stolen from shadertoy
 const fragShader = `
 precision highp float;
 
@@ -113,12 +111,9 @@ void main() {
 `;
 
 
-// --- P5.JS SETUP ---
-
 let tunnelShader;
 
 function setup() {
-  // Strip default HTML margins/scrollbars
   document.body.style.margin = '0';
   document.body.style.padding = '0';
   document.body.style.overflow = 'hidden';
